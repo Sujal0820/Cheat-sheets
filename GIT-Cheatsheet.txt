@@ -1,0 +1,93 @@
+Title: Git Command Cheatsheet
+
+Repository Basics
+git init
+git clone URL
+git status
+git add .
+git commit -m "message"
+
+Sync with Remote
+git push origin main
+git pull origin main
+
+Branching
+git branch
+git branch new-feature
+git checkout new-feature
+git checkout -b dev
+git merge new-feature
+
+Undo / Fix
+git reset file
+git reset --hard
+git log
+git revert <commit>
+
+UPLOAD EXISTING PROJECT TO A NEW GITHUB REPO
+
+Step 1: Create a new repo on GitHub
+Do NOT add README, .gitignore, or license (optional).
+
+Step 2: Initialize Git in your local project
+
+cd your-project-folder
+git init
+
+
+Step 3: Add all files
+
+git add .
+
+
+Step 4: Commit
+
+git commit -m "Initial project upload"
+
+
+Step 5: Add remote
+Replace URL with your repo’s link:
+
+git remote add origin https://github.com/your-username/repo-name.git
+
+
+Step 6: Push to GitHub
+
+git push -u origin main
+
+
+Your local project is now uploaded.
+
+CLONE AN EXISTING REPO FROM GITHUB
+
+Step 1: Copy the HTTPS URL
+Example: https://github.com/user/repo.git
+
+Step 2: Clone the repo
+
+git clone https://github.com/user/repo.git
+
+
+Step 3: Enter the folder
+
+cd repo
+
+
+Now you can modify files, commit, and push.
+
+Update cloned repo
+
+git pull origin main
+
+
+Typical Workflow
+
+git pull
+
+Make changes
+
+git add .
+
+git commit -m ""
+
+git push

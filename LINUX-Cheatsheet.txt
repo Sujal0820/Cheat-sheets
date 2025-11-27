@@ -1,0 +1,56 @@
+Title: Linux Command Cheatsheet
+
+Basic Navigation
+pwd — Show current directory
+ls — List files
+ls -l — Detailed list
+cd folder — Move into folder
+cd .. — Go back
+mkdir name — Create directory
+rmdir name — Remove empty directory
+
+File Operations
+touch file.txt — Create empty file
+cp src dest — Copy file
+mv old new — Move/rename
+rm file.txt — Remove file
+rm -r folder — Remove folder recursively
+
+Viewing Files
+cat file.txt — Show file content
+head file.txt — First lines
+tail file.txt — Last lines
+less file.txt — Scrollable view
+
+Permissions
+ls -l — View permissions
+chmod +x script.sh — Add execute
+chmod 755 file — Owner rwx, others r-x
+chmod 600 file — Owner read/write only
+
+Permission Types:
+r → read
+w → write
+x → execute
+
+System & Process Commands
+top — Live system monitor
+htop — Improved top (if installed)
+ps aux — Show all processes
+kill PID — Stop process
+grep "text" file — Search text in file
+
+Search & Locate
+find . -name "*.txt" — Search files
+locate filename — Fast file search
+
+Networking
+ping host — Connectivity check
+ifconfig / ip addr — Show network info
+curl URL — Test API/web
+
+Services (systemd)
+systemctl status service
+systemctl start service
+systemctl stop service
+systemctl restart service
